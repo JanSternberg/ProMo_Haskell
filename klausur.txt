@@ -1,0 +1,9 @@
+probeklausur 2024 ;) durchrechnen!!!
+
+HK 2024
+Erste AUfgabe meist Rekursion, Endrekursion, pointfree mit foldr
+
+
+Instanzen !!!
+
+curry ??? / uncurry !!!!

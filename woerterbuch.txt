@@ -7,4 +7,8 @@
 ("kühlschrank","eiskastn")
 ("brötchen","semmel")
 ("schlafanzug","schlofanzug")
-("arbeiten","schaffa")sdfsdf
+('Hallo','Servus')
+('hallo','servus')
+('hallo ','servus')
+('hallllllo ','servvvvvus')
+(':q','')
